@@ -93,7 +93,7 @@ window.FINAIS = [
   ]
  },
  {
-  "nome": "Reserva",
+  "nome": "Reservas",
   "sobre": "3 vídeos guardados, para usar se precisar.",
   "videos": [
    {
