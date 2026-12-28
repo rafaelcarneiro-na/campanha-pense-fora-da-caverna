@@ -40,7 +40,7 @@ window.FINAIS = [
     "titulo": "Novo demais",
     "dur": "0:29",
     "mb": 89,
-    "arquivo": "media/finais/topo-5-novo-demais.mp4?v=2",
+    "arquivo": "media/finais/topo-5-novo-demais.mp4?v=3",
     "capa": "media/finais/topo-5-novo-demais.jpg",
     "alta": "https://github.com/rafaelcarneiro-na/campanha-pense-fora-da-caverna/releases/download/videos-2026-12-28/topo-5-novo-demais.mp4"
    }
